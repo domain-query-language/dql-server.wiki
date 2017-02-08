@@ -69,3 +69,5 @@ We will create specific types of Errors that are used to report these errors.
 
 Each error will have an "Error" method, so that it can be passed around as a generic "error" interface.
 The string returned by "Error" may not be the error message returned in the JSON, but in most cases we should strive to make them the same. The logic being, if the error message isn't useful in the API, then it's probably not useful at all.
+
+Each error's attributes should be public, incase we want to print the error differently in different contexts.
