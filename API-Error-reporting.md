@@ -61,8 +61,8 @@ We will create specific types of Errors that are used to report these errors.
 
 2. Input validation/Command validation
 - ValidationError
- - UnexpectedTokenError
- - UnexpectedTokenValueError
+ - UnexpectedTokenError: "Error at char 5, expected [identifier], got [with] instead"
+ - UnexpectedTokenValueError: ""Error at char 12, expected 'database', got 'hammocks' instead"
 
 3. Domain Errors
 - InvariantError
